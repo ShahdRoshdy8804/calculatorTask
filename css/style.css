@@ -1,0 +1,21 @@
+.calculator-body{
+    margin: 100px auto;
+    width: 350px;
+    height: 400px;
+    border: 1.5px  solid  black;
+    
+    
+}
+
+.form-control{
+    width: 300px !important;
+    margin-top: 20px;
+    margin-left: 8px;
+}
+.calculator-btn{
+    margin: 10px;
+    font-weight: bold;
+    
+    margin-left: 15px;
+
+}
